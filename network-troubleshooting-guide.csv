@@ -1,0 +1,15 @@
+step_id,step,layer,priority,status,owner,due_date,note
+N01,Check the cable and the port LEDs,Physical,High,Done,Sample owner - IT support,2026-11-20,Sample item - reseat the cable before anything else
+N02,Confirm the device has link and an IP address,Link,High,Done,Sample owner - IT support,2026-11-21,Sample item - no link no network
+N03,Ping the default gateway from the device,Network,High,Done,Sample owner - IT support,2026-11-21,Sample item - gateway answers means the local network works
+N04,Ping an outside address by IP number,Network,High,In progress,Sample owner - IT support,2026-12-03,Sample item - IP works but names fail points to DNS
+N05,Test DNS by resolving a public name,Network,High,In progress,Sample owner - IT support,2026-12-04,Sample item - try a second DNS server to compare
+N06,Check the switch port and VLAN assignment,Link,Medium,Not started,Sample owner - IT support,2026-12-05,Sample item - wrong VLAN looks like no network at all
+N07,Check the DHCP scope for free addresses,Network,Medium,In progress,Sample owner - IT support,2026-12-06,Sample item - a full scope hands out no address
+N08,Test the application port with a simple connection check,Transport,High,Not started,Sample owner - IT support,2026-12-07,Sample item - ping can pass while the service port is closed
+N09,Check the firewall rule for the service,Transport,Medium,Not started,Sample owner - IT support,2026-12-09,Sample item - one rule can block one service only
+N10,Restart the affected service and retest,Application,Medium,Done,Sample owner - IT support,2026-11-24,Sample item - restart after the cause is known not before
+N11,Check the proxy or VPN settings on the device,Application,Low,Not started,Sample owner - IT support,2026-12-12,Sample item - a stale proxy breaks only some sites
+N12,Record the symptoms and the steps tried,Documentation,High,Done,Sample owner - IT support,2026-11-22,Sample item - the next person starts from the log not from zero
+N13,Compare with a known-good device on the same network,Physical,Medium,Not started,Sample owner - IT support,2026-12-15,Sample item - same fault on two devices points to the network
+N14,Escalate with the log if the fault is still open,Documentation,Medium,Not started,Sample owner - IT support,2026-12-18,Sample item - escalate with evidence not with a guess
